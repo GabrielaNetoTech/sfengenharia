@@ -1,0 +1,139 @@
+.start {
+  padding: 105px 0 40px;
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 70px;
+  align-items: start;
+}
+.start-intro { position: sticky; top: 30px; }
+.start-intro h2 { margin: 18px 0; font-size: clamp(40px,4.5vw,62px); }
+.start-intro p { max-width: 390px; color: #53627f; line-height: 1.7; }
+.start-options { display: grid; gap: 12px; }
+.start-card {
+  min-height: 155px;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  padding: 25px;
+  border: 1px solid rgba(45,70,131,.14);
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 14px 40px rgba(45,70,131,.07);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.start-card:hover { transform: translateY(-3px); box-shadow: 0 20px 48px rgba(45,70,131,.13); }
+.start-card.featured { background: linear-gradient(135deg,#2d4683,#4699f2); color: white; border-color: transparent; }
+.start-number { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid currentColor; border-radius: 50%; font-size: 10px; opacity: .55; }
+.start-card > div { display: grid; grid-template-columns: 1fr auto; gap: 8px 20px; }
+.start-card b { grid-column: 1 / 3; font-size: 20px; letter-spacing: -.025em; }
+.start-card small { max-width: 390px; line-height: 1.55; opacity: .62; }
+.start-card strong { align-self: end; font-size: 11px; color: #2d4683; }
+.start-card.featured strong { color: white; }
+
+.section-side { width: 360px; }
+.section-side p { color: #afbdd5; line-height: 1.7; }
+.section-side span { display: block; margin-top: 18px; color: #75b7ff; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.equipment {
+  display: grid;
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 270px;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 3px 3px 22px;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #4699f2 rgba(255,255,255,.08);
+}
+.equipment > a {
+  min-width: 0;
+  grid-template-rows: 210px auto auto;
+  scroll-snap-align: start;
+}
+.equipment > a > div {
+  width: 100%;
+  height: 210px;
+}
+.equipment > a > div img {
+  width: 100%;
+  height: 100%;
+  padding: 18px;
+  object-fit: contain;
+}
+
+.final {
+  min-height: 390px;
+  padding: 65px 72px;
+  gap: 50px;
+  background: linear-gradient(125deg,#dcecff 0%,#8bc3ff 55%,#4699f2 100%);
+  overflow: hidden;
+  position: relative;
+}
+.final::after { content: "SF"; position: absolute; right: -25px; bottom: -80px; color: rgba(255,255,255,.18); font-size: 280px; font-weight: 900; line-height: 1; pointer-events: none; }
+.final-copy { position: relative; z-index: 1; }
+.final-copy h2 { margin-bottom: 18px; }
+.final-copy p { max-width: 530px; margin: 0; color: #17315e; line-height: 1.65; }
+.final-button {
+  position: relative;
+  z-index: 1;
+  min-width: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: #071a38;
+  color: white;
+  box-shadow: 0 18px 45px rgba(7,26,56,.26);
+  transition: transform .25s ease, background .25s ease;
+}
+.final-button:hover { transform: translateY(-4px); background: #2d4683; }
+.final-button > span { display: grid; gap: 6px; }
+.final-button small { font-size: 9px; letter-spacing: .08em; text-transform: uppercase; opacity: .56; }
+.final-button b { font-size: 16px; }
+.final-button > span + span { width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; display: grid; place-items: center; }
+
+.site-footer { margin-top: 90px; padding-top: 70px; background: #071a38; color: white; }
+.footer-main { display: grid; grid-template-columns: 1.3fr .8fr 1fr; gap: 75px; padding-bottom: 60px; }
+.footer-brand .brand img { filter: brightness(0) invert(1); }
+.footer-brand > p { max-width: 330px; color: #aebbd0; line-height: 1.65; font-size: 13px; }
+.footer-social { display: flex; gap: 10px; margin-top: 24px; }
+.footer-social a { padding: 10px 13px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; font-size: 10px; }
+.footer-col { display: grid; align-content: start; gap: 14px; }
+.footer-col > span { margin-bottom: 8px; color: #72b6ff; font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.footer-col a { color: #c3ccda; font-size: 12px; }
+.footer-col.location strong { font-size: 14px; line-height: 1.6; }
+.footer-col.location p { margin: 0; color: #8f9cb1; font-size: 11px; }
+.footer-col.location a { width: max-content; display: flex; align-items: center; gap: 12px; margin-top: 7px; color: white; font-weight: 700; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 22px 0 28px; border-top: 1px solid rgba(255,255,255,.1); color: #7f8ba0; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+
+@media (max-width: 900px) {
+  .start { grid-template-columns: 1fr; gap: 35px; }
+  .start-intro { position: static; }
+  .equipment { grid-template-columns: none; grid-auto-columns: 270px; }
+  .final { align-items: flex-start; flex-direction: column; }
+  .final-button { width: 100%; }
+  .footer-main { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / 3; }
+}
+@media (max-width: 600px) {
+  .start { padding: 80px 0 10px; }
+  .start-card { min-height: auto; padding: 19px; grid-template-columns: 34px 1fr; }
+  .start-number { width: 30px; height: 30px; }
+  .start-card > div { display: grid; grid-template-columns: 1fr; }
+  .start-card b { grid-column: 1; font-size: 17px; }
+  .start-card strong { margin-top: 8px; }
+  .section-side { width: auto; }
+  .section-side span { margin-bottom: 22px; }
+  .equipment { grid-template-columns: none; grid-auto-columns: 78%; gap: 12px; padding-bottom: 16px; }
+  .equipment > a { grid-template-rows: 190px auto auto; }
+  .equipment > a > div { height: 190px; }
+  .final { min-height: auto; padding: 42px 26px; border-radius: 25px; gap: 32px; }
+  .final::after { font-size: 190px; }
+  .final-copy h2 { font-size: 48px; }
+  .final-button { min-width: 0; }
+  .site-footer { margin-top: 65px; padding-top: 55px; }
+  .footer-main { grid-template-columns: 1fr; gap: 38px; }
+  .footer-brand { grid-column: 1; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; }
+}
